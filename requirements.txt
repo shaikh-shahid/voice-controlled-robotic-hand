@@ -1,0 +1,6 @@
+requests
+pyserial
+sounddevice
+vosk
+numpy
+openai-whisper
